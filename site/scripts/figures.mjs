@@ -19,9 +19,7 @@ try {
   commit = 'main';
 }
 const repo = 'https://github.com/nrynss/kalari';
-const demo = 'https://kalari.nryn.dev';
 const blob = (p) => `${repo}/blob/${commit}/${p}`;
-const runUrl = (id) => `${demo}/run.html?id=${id}`;
 
 const readJson = (p) => JSON.parse(readFileSync(path.join(root, p), 'utf8'));
 const results = readFileSync(path.join(root, 'bench/RESULTS.md'), 'utf8');
@@ -279,7 +277,6 @@ const groupRows = Object.entries(groups)
       repeats: items.map((x) => ({
         file: x.path,
         fileUrl: blob(x.path),
-        runUrl: runUrl(x.doc.run_id),
       })),
     };
   })
@@ -288,7 +285,6 @@ const groupRows = Object.entries(groups)
 const figures = {
   commit,
   repo,
-  demo,
   frozen: {
     sessions: 60,
     kalariSessions: 20,

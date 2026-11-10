@@ -13,7 +13,7 @@ The demonstrated host shape is measured in <RepoLink path="dev-diary/research/vu
 
 What ran at once: 102 user-path sessions on the one VM, back to back, each against API microVMs with per-run sandboxes alongside. Each API service runs in its own microVM with egress denied and its port published on the VM public address, per the proved route in <RepoLink path="bench/README.md">bench/README.md</RepoLink>. Each session runs its candidate, baseline, and checks in fresh per-run microVMs through Kalari per-run broker, with its own network policy from the gate. The 102 repeat rows record the VM public address as their API base with live and grading ports, and per-run containment policies, in `bench/rows-0.2.3/results.json`.
 
-The public interface lives at [kalari.nryn.dev](https://kalari.nryn.dev/). These docs live under its `/docs/` path.
+The demo VM that served the public interface has been retired. The deployment below is how it was run, and how to run your own.
 
 ## What Vultr runs
 

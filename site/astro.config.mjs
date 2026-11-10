@@ -5,7 +5,7 @@ import mdx from '@astrojs/mdx';
 // Build for two homes from one source. Defaults ship the public Pages site,
 // so a bare build never stamps localhost canonicals onto public pages.
 // GitHub Pages: ASTRO_SITE=https://nrynss.github.io ASTRO_BASE=/kalari
-// VM docs:      ASTRO_SITE=https://kalari.nryn.dev ASTRO_BASE=/docs
+// Self-hosted:  ASTRO_SITE=https://<your-host> ASTRO_BASE=/docs
 const site = process.env.ASTRO_SITE ?? 'https://nrynss.github.io';
 const base = process.env.ASTRO_BASE ?? '/kalari';
 
@@ -33,7 +33,6 @@ export default defineConfig({
         { label: 'Install and configure', slug: 'run-it-yourself' },
         { label: 'MCP and tool commands', slug: 'mcp' },
         { label: 'Evidence and limits', slug: 'evidence' },
-        { label: 'For agents (llms.txt)', link: 'https://kalari.nryn.dev/llms.txt' },
       ],
       social: [
         {
